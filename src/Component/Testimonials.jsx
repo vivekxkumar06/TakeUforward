@@ -1,5 +1,9 @@
 import React from "react";
-
+const TwitterIcon = () => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
 const testimonials = [
   {
     name: "Kshitij",
@@ -42,12 +46,12 @@ the case with TUF. 👏”`,
 
 The personalized roadmap and lifetime access make it even better.
 
-Highly Recommending TUF+ V3 for anyone serious about their tech career 🔥”`,
+Highly Recommending TUF+ AI for anyone serious about their tech career 🔥”`,
   },
   {
     name: "Ankush Dhaka",
     username: "@ankush",
-    text: `TUF+ V3
+    text: `TUF+ AI
 “What a great demo! Nicely done @striver_79 and team!! 👌
 
 So excited to think about all the devs who would be using this product to prepare themselves for the challenges and skills ahead!
@@ -59,7 +63,7 @@ It has a single-pay lifetime access license!! So cool! ❤️
   {
     name: "Saurabh Kumar",
     username: "@saurabh",
-    text: `“TUF+ V3 is a one-of-a-kind platform that's revolutionizing interview prep.
+    text: `“TUF+ AI is a one-of-a-kind platform that's revolutionizing interview prep.
 Really amazing what @striver_79 and team have pulled in such a small amount of time. The attention to detail and comprehensive coverage of topics is outstanding.
 Definitely the best platform I've seen for technical interview preparation!”`,
   },
@@ -78,7 +82,7 @@ export default function Testimonials() {
       {/* Heading */}
       <div className="text-center mb-14">
         <h1 className="text-3xl md:text-4xl font-bold">
-          What People Are Saying
+          What People Are Saying About AI
         </h1>
         <p className="text-gray-400 mt-2 text-sm">
           Real testimonials from our community of successful engineers
@@ -86,22 +90,20 @@ export default function Testimonials() {
       </div>
 
       {/* Grid */}
-      <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 max-w-7xl mx-auto place-items-center">
+      <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 max-w-7xl mx-auto place-items-stretch">
         {testimonials.map((item, index) => (
           <div
             key={index}
-            className="bg-black border border-gray-800 rounded-xl p-6 
-            w-full max-w-[360px] min-h-[380px] flex flex-col justify-between
-            relative hover:scale-105 transition duration-300"
+            className="bg-black border border-gray-800 rounded-xl p-6 w-full h-full flex flex-col justify-between relative hover:scale-105 transition duration-300"
           >
             {/* Top Section */}
             <div>
               <span className="text-orange-500 text-xs font-semibold">
-                TUF+ V3
+                TUF+ AI
               </span>
 
               <span className="absolute top-3 right-3 text-white cursor-pointer font-bold text-4xl ">
-                ✕
+                <TwitterIcon />
               </span>
 
               {/* Text Handling */}

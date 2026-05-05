@@ -27,8 +27,7 @@ const tabs = [
       "Solutions with time & space complexity",
     ],
     cta: "Browse Problems",
-    image:
-      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=700&q=80",
+    image: "/assets/home.png",
   },
   {
     id: "lifetime",
@@ -41,8 +40,7 @@ const tabs = [
       "Access on any device, anytime",
     ],
     cta: "Get Lifetime Access",
-    image:
-      "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=700&q=80",
+    image: "/assets/oops.png",
   },
   {
     id: "roadmap",
@@ -56,8 +54,7 @@ const tabs = [
       "Milestone tracking & reminders",
     ],
     cta: "View Roadmap",
-    image:
-      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=700&q=80",
+    image: "/assets/road.png",
   },
   {
     id: "core",
@@ -71,8 +68,7 @@ const tabs = [
       "Mock interviews on core topics",
     ],
     cta: "Explore Subjects",
-    image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=80",
+    image: "/assets/questions.png",
   },
   {
     id: "oops",
@@ -86,8 +82,7 @@ const tabs = [
       "Low-level design interview questions",
     ],
     cta: "Start OOPs",
-    image:
-      "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=700&q=80",
+    image: "/assets/core.png",
   },
 ];
 
@@ -106,7 +101,7 @@ export default function InterviewCracker() {
       {/* Heading */}
       <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold text-white text-center mb-8 leading-tight px-2">
         Everything You Need to{" "}
-        <span className="text-orange-500">Crack Interviews</span>
+        <span className="text-orange-500">Crack Interviews with AI</span>
       </h1>
 
       {/* ── Tab Bar ── */}

@@ -71,7 +71,7 @@ const LogoMark = ({ size = "md" }) => {
       : "w-14 h-14 text-xl rounded-xl";
   return (
     <div
-      className={`${dim} bg-[#1a1a1a] border border-orange-500/30 flex items-center justify-center shadow-lg shadow-orange-900/20 flex-shrink-0`}
+      className={`${dim} bg-[#1a1a1a] border border-orange-500/30 flex items-center justify-center shadow-lg shadow-orange-900/20 shrink-0`}
     >
       <span
         className="font-black text-orange-500"
@@ -130,7 +130,7 @@ const TopBrand = () => (
   <div className="relative flex flex-col items-center py-20 overflow-hidden">
     {/* Spotlight glow */}
     <div
-      className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[280px] pointer-events-none"
+      className="absolute top-0 left-1/2 -translate-x-1/2 w-150 h-70 pointer-events-none"
       style={{
         background:
           "radial-gradient(ellipse at 50% 0%, rgba(249,115,22,0.22) 0%, rgba(249,115,22,0.07) 45%, transparent 70%)",
@@ -215,10 +215,9 @@ export default function Footer() {
           <div className="md:col-span-1 flex flex-col gap-5">
             <LogoMark size="sm" />
 
-            <p className="text-sm text-gray-400 leading-relaxed max-w-[200px]">
-              The best place to learn data Structures, algorithms, most asked
-              coding interview questions. real interview experiences free of
-              cost.
+            <p className="text-sm text-gray-400 leading-relaxed max-w-55">
+              The best AI-powered place to learn data structures, algorithms,
+              interview questions and real job-ready problem solving.
             </p>
 
             {/* Social row */}
@@ -249,7 +248,7 @@ export default function Footer() {
           className="border-t py-5 px-6 text-center text-xs text-gray-600"
           style={{ borderColor: "rgba(255,255,255,0.05)" }}
         >
-          © {new Date().getFullYear()} takeUforward. All rights reserved.
+          © {new Date().getFullYear()} takeUforward AI. All rights reserved.
         </div>
       </footer>
     </div>

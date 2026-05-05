@@ -180,7 +180,7 @@ export default function Pricing() {
       {/* Heading */}
       <div className="text-center mb-12 px-2">
         <h1 className="text-3xl sm:text-4xl font-bold text-white">
-          Choose Your <span className="text-orange-500">Plan</span>
+          Choose Your <span className="text-orange-500">AI Plan</span>
         </h1>
         <p className="text-gray-400 mt-2 text-sm sm:text-base">
           Select the perfect plan for your coding journey

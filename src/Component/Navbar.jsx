@@ -13,7 +13,7 @@ export default function Navbar() {
             src="https://img.icons8.com/ios_filled/1200/vercel.jpg"
             alt="logo"
           />
-          <h4 className="font-semibold text-sm">takeUforward</h4>
+          <h4 className="font-semibold text-sm">takeUforward AI</h4>
         </div>
 
         {/* Desktop Nav */}
@@ -31,7 +31,7 @@ export default function Navbar() {
 
         {/* Desktop Login + Mobile Hamburger */}
         <div className="flex items-center gap-3">
-          <button className="hidden md:block bg-[#EA763F] border border-amber-950 px-3 py-1 rounded-b-md hover:bg-red-700 transition-colors text-sm">
+          <button className="hidden md:block bg-[#EA763F] border border-amber-950 px-4 py-2 rounded-b-md hover:bg-red-700 transition-colors text-sm">
             Login
           </button>
 
@@ -77,7 +77,7 @@ export default function Navbar() {
             Resources
           </li>
         </ul>
-        <button className="w-full bg-[#EA763F] border border-amber-950 px-3 py-2 rounded-b-md hover:bg-red-700 transition-colors text-sm mb-2">
+        <button className="w-full bg-[#EA763F] border border-amber-950 px-4 py-2 rounded-b-md hover:bg-red-700 transition-colors text-sm mb-2">
           Login
         </button>
       </div>

@@ -89,7 +89,7 @@ const StatusWithBadge = ({ value, badge }) => {
 
       {/* Badge */}
       {badge && (
-        <span className="text-[10px] px-2 py-[2px] rounded bg-orange-500/20 text-orange-400 border border-orange-500">
+        <span className="text-[10px] px-2 py-0.5 rounded bg-orange-500/20 text-orange-400 border border-orange-500">
           {badge}
         </span>
       )}
@@ -106,46 +106,47 @@ export default function CompareTable() {
       </h1>
 
       <p className="text-center text-gray-400 mb-10 text-sm">
-        See how TUF stands out from other platforms
+        See how TUF AI stands out from other platforms
       </p>
 
       {/* Table */}
-      <div className="max-w-6xl mx-auto rounded-xl overflow-hidden border border-gray-700">
-        {/* Header */}
-        <div className="grid grid-cols-3 bg-[#1D1C20] font-semibold text-sm">
-          <div className="p-6 border-r border-gray-700">Features</div>
-          <div className="p-6 border-r border-gray-700 text-orange-400">
-            TUF +
+      <div className="max-w-6xl mx-auto rounded-xl overflow-hidden border border-gray-700 overflow-x-auto">
+        <div className="min-w-full">
+          {/* Header */}
+          <div className="grid grid-cols-1 md:grid-cols-3 bg-[#1D1C20] font-semibold text-sm">
+            <div className="p-6 border-b border-gray-700 md:border-b-0 md:border-r md:border-gray-700">
+              Features
+            </div>
+            <div className="p-6 border-b border-gray-700 md:border-b-0 md:border-r md:border-gray-700 text-orange-400">
+              TUF AI
+            </div>
+            <div className="p-6">Alpha Platforms</div>
           </div>
-          <div className="p-6">Alpha Platforms</div>
+
+          {/* Rows */}
+          {data.map((item, index) => (
+            <div
+              key={index}
+              className={`grid grid-cols-1 md:grid-cols-3 ${
+                index % 2 === 0 ? "bg-black" : "bg-[#1A1A1D]"
+              }`}
+            >
+              <div className="p-6 border-t border-gray-800 text-sm">
+                {item.feature}
+              </div>
+
+              <div className="p-6 border-t border-gray-800 md:border-l md:border-gray-800">
+                <StatusWithBadge value={item.tuf} badge={item.tufBadge} />
+                <p className="text-xs text-gray-400 mt-1">{item.tufDesc}</p>
+              </div>
+
+              <div className="p-6 border-t border-gray-800 md:border-l md:border-gray-800">
+                <StatusWithBadge value={item.alpha} />
+                <p className="text-xs text-gray-400 mt-1">{item.alphaDesc}</p>
+              </div>
+            </div>
+          ))}
         </div>
-
-        {/* Rows */}
-        {data.map((item, index) => (
-          <div
-            key={index}
-            className={`grid grid-cols-3 ${
-              index % 2 === 0 ? "bg-black" : "bg-[#1A1A1D]"
-            }`}
-          >
-            {/* Feature */}
-            <div className="p-6 border-t border-gray-800 text-sm">
-              {item.feature}
-            </div>
-
-            {/* TUF */}
-            <div className="p-6 border-t border-gray-800 border-l border-gray-800">
-              <StatusWithBadge value={item.tuf} badge={item.tufBadge} />
-              <p className="text-xs text-gray-400 mt-1">{item.tufDesc}</p>
-            </div>
-
-            {/* Alpha */}
-            <div className="p-6 border-t border-gray-800 border-l border-gray-800">
-              <StatusWithBadge value={item.alpha} />
-              <p className="text-xs text-gray-400 mt-1">{item.alphaDesc}</p>
-            </div>
-          </div>
-        ))}
       </div>
     </div>
   );

@@ -9,16 +9,14 @@ import Footer from "./Component/Footer.jsx";
 
 export default function App() {
   return (
-    <div>
-      <div>
-        <Navbar />
-        <Product />
-        <Hero />
-        <PricingPlans />
-        <Testimonials />
-        <CompareTable />
-        <Footer />
-      </div>
+    <div className="min-h-screen w-full overflow-x-hidden">
+      <Navbar />
+      <Product />
+      <Hero />
+      <PricingPlans />
+      <Testimonials />
+      <CompareTable />
+      <Footer />
     </div>
   );
 }
